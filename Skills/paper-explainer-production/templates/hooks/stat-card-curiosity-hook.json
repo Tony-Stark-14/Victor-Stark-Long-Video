@@ -1,0 +1,23 @@
+{
+  "id": "stat-card-curiosity-hook",
+  "section": "hook",
+  "layout": "stat",
+  "requires": [
+    "metric",
+    "label"
+  ],
+  "editorial_use": "Show the sourced number in a burgundy card and return to the frame that proves it.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "metric",
+    "label"
+  ]
+}

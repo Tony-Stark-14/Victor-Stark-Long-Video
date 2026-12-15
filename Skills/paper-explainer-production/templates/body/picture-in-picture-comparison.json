@@ -1,0 +1,22 @@
+{
+  "id": "picture-in-picture-comparison",
+  "section": "body",
+  "layout": "pip",
+  "requires": [
+    "other"
+  ],
+  "editorial_use": "Overlay a smaller real reference while the source action stays visible.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "other",
+    "position"
+  ]
+}

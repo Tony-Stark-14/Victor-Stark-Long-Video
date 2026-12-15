@@ -1,0 +1,18 @@
+{
+  "id": "proof-first-result-hook",
+  "section": "hook",
+  "layout": "proof",
+  "requires": [],
+  "editorial_use": "Lead with the finished output in motion. Cut on the name of the tool or the first reproducible action.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "quick-subscribe-outro",
+  "section": "cta",
+  "layout": "outro",
+  "requires": [
+    "cta"
+  ],
+  "editorial_use": "Place a compact sign-off over the concluding proof image.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "cta"
+  ]
+}

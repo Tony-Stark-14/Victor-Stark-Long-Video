@@ -1,0 +1,21 @@
+{
+  "id": "fast-montage-payoff-hook",
+  "section": "hook",
+  "layout": "montage",
+  "requires": [
+    "other"
+  ],
+  "editorial_use": "Use two distinct verified results or stages on adjacent narration beats.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "other"
+  ]
+}

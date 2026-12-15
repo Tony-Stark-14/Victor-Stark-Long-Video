@@ -1,0 +1,13 @@
+# Required review before delivery
+
+**Full video.** Watch from the start at normal speed. Can you name the promised result before the first instructional step? Can you reproduce the steps in sequence? Does the ending pay off the opening? Is there exactly one intelligible next action? Compare at least one opening and one body shot to the matching reference technique. Hold the finished result long enough to register.
+
+**Hook only.** Verify the first frame, first spoken clause, evidence behind the promise, screen geometry and last frame leading naturally into instruction. Confirm each word's first/last visible frame against the source audio. Listen to the first two seconds at low volume. A numerical hook must show its source and unit.
+
+**Body only.** Verify where the body starts and ends, each actual state change, prompt and settings legibility at phone size, time spent waiting, and the return to the output. Check every significant target by stepping across the cut and playing the camera move at normal speed. The pointer, target and confirming state should survive the framing.
+
+**All modes.** Review every sheet. Compare representative source and finished frames. Inspect all moving crops for a twitch at start/stop, fractional-pixel stair-stepping, unnecessary travel and a readable endpoint. Test the longest label, smallest UI text, comparative crops, caption collisions and last CTA frame. Listen to the exported AAC around cuts, cue attacks and the loudest speech. Spot-check synchronization near start, middle and end against a visible/spoken anchor where available. Measure offsets as frames or write “no sync anchor” when appropriate. One frame is 33.3 ms. Decode the entire file, check exact frame count, 1080p, 30 fps, stereo 48 kHz, A/V endpoints, loudness, true peak, and actual hash.
+
+The runner produces a technical QA report with sheets for cut entries/exits, midpoints, moves, captions and cues. It cannot judge a claim, listen like the audience, verify an apparent UI target or certify editorial taste. Record evidence as “time — observation — decision”. Repair and rerender using the same identity. Append the editorial verdict only after reviewing the actual exported master. A subsequent render resets editorial sign-off.
+
+The runner also compares three interior audio windows of the decoded export against the premaster by normalized cross-correlation. A confident offset over one frame fails technical QA. Quiet or ambiguous signals can yield fewer usable anchors, which the editor must review in playback. Every tenth video frame is reduced to a grayscale thumbnail; near-uniform black candidates are included on the review sheets. A dark screen can be intentional.

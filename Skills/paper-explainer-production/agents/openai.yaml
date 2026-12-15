@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Explainer Production"
+  short_description: "Edit videos and run independent video QA"
+  default_prompt: "Use $paper-explainer-production to turn this footage into an edited video and have an independent agent review it before delivery."

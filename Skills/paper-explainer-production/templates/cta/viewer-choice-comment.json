@@ -1,0 +1,23 @@
+{
+  "id": "viewer-choice-comment",
+  "section": "cta",
+  "layout": "comment",
+  "requires": [
+    "question",
+    "cta"
+  ],
+  "editorial_use": "Type a short real question or the exact requested comment into a comment-style field.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "question",
+    "cta"
+  ]
+}

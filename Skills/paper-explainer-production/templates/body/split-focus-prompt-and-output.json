@@ -1,0 +1,23 @@
+{
+  "id": "split-focus-prompt-and-output",
+  "section": "body",
+  "layout": "pair",
+  "requires": [
+    "other"
+  ],
+  "editorial_use": "Compare a selected prompt or setting with the corresponding output.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "other",
+    "left_label",
+    "right_label"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "seamless-next-video-bridge",
+  "section": "cta",
+  "layout": "bridge",
+  "requires": [
+    "cta"
+  ],
+  "editorial_use": "Return to the result and invite the specific follow-up.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "cta"
+  ]
+}

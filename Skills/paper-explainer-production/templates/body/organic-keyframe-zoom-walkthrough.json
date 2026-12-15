@@ -1,0 +1,20 @@
+{
+  "id": "organic-keyframe-zoom-walkthrough",
+  "section": "body",
+  "layout": "camera",
+  "requires": [],
+  "editorial_use": "Hold the screen. Make one eased move only when an important control needs magnification.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "start_view",
+    "end_view"
+  ]
+}

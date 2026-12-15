@@ -1,0 +1,24 @@
+{
+  "id": "minimal-step-pill-walkthrough",
+  "section": "body",
+  "layout": "pill",
+  "requires": [
+    "label"
+  ],
+  "editorial_use": "A compact step label sits in verified empty space. Let the native interaction run.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "label",
+    "start_view",
+    "end_view",
+    "position"
+  ]
+}

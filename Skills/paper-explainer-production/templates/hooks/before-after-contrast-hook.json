@@ -1,0 +1,23 @@
+{
+  "id": "before-after-contrast-hook",
+  "section": "hook",
+  "layout": "pair",
+  "requires": [
+    "other"
+  ],
+  "editorial_use": "Place the genuine input and output on equal-sized fields. Label their roles.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "other",
+    "left_label",
+    "right_label"
+  ]
+}

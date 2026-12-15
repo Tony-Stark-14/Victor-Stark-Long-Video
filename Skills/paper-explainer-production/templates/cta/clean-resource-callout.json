@@ -1,0 +1,23 @@
+{
+  "id": "clean-resource-callout",
+  "section": "cta",
+  "layout": "resource",
+  "requires": [
+    "resource",
+    "cta"
+  ],
+  "editorial_use": "Place a single resource invitation on a charcoal panel. Verify that the resource is available.",
+  "parameters": [
+    "source",
+    "in",
+    "out",
+    "crop",
+    "audio",
+    "captions",
+    "words",
+    "events",
+    "instruction",
+    "resource",
+    "cta"
+  ]
+}
